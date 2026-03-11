@@ -1,3 +1,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+
+body{
+    background-color: black;
+}
+
+#tasklist::-webkit-scrollbar{
+display: none;
+}
+#alltas::-webkit-scrollbar{
+display: none;
+}
